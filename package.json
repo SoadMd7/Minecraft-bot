@@ -1,8 +1,7 @@
 
 {
-  "name": "hypixel-minecraft-bot",
+  "name": "minecraft-hypixel-bot",
   "version": "1.0.0",
-  "description": "Minecraft Chat and AFK Bot",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
